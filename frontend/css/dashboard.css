@@ -1,0 +1,24 @@
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin:16px 0}
+.stat{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);border-left:6px solid var(--orange)}
+.stat small{color:var(--muted)}.stat .big{font-size:1.7rem;font-weight:700;color:var(--green)}
+.bar{background:#e6dcc3;border-radius:999px;height:14px;overflow:hidden;margin:4px 0 12px}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),var(--orange));border-radius:999px;transition:width .6s}
+.bar.over>i{background:var(--red)}
+.chart{display:flex;align-items:flex-end;gap:6px;height:180px;padding:10px;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow-x:auto}
+.chart .col{flex:1;min-width:18px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.chart .col i{width:100%;background:var(--green2);border-radius:6px 6px 0 0;min-height:2px}
+.chart .col span{font-size:.62rem;color:var(--muted);margin-top:3px}
+table.data{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+table.data th{background:var(--green);color:#fff;text-align:left;padding:10px;font-size:.85rem}
+table.data td{padding:9px 10px;border-bottom:1px solid #efe3c8;font-size:.9rem;vertical-align:top}
+.tablewrap{overflow-x:auto}
+.cartrow{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #eadfc3;flex-wrap:wrap}
+.cartrow .grow{flex:1;min-width:150px}
+.qty{display:inline-flex;align-items:center;gap:8px}
+.qty button{width:30px;height:30px;border-radius:50%;border:0;background:var(--beige);cursor:pointer;font-size:1.1rem}
+.summary{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:var(--shadow)}
+.summary .line{display:flex;justify-content:space-between;padding:4px 0}
+.summary .total{font-weight:700;font-size:1.2rem;border-top:2px dashed #d9ccb0;margin-top:8px;padding-top:8px}
+.status{display:inline-block;padding:2px 12px;border-radius:999px;font-size:.78rem;font-weight:700;background:var(--beige);color:var(--green)}
+.status.CANCELLED{background:#fde2dd;color:var(--red)}.status.DELIVERED{background:#cfe9d6}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:20px}
